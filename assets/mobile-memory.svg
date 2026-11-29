@@ -1,0 +1,23 @@
+<svg width="310" height="220" viewBox="0 0 310 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g clip-path="url(#clip0_1_136)">
+<path d="M310 0H0V220H310V0Z" fill="#E9EDF9"/>
+<path d="M17.4375 36.6667H292.562Z" fill="black"/>
+<path d="M17.4375 36.6667H292.562" stroke-width="1.19199" stroke="#CCD3E4"/>
+<path d="M17.4375 73.3333H292.562Z" fill="black"/>
+<path d="M17.4375 73.3333H292.562" stroke-width="1.19199" stroke="#CCD3E4"/>
+<path d="M17.4375 110H292.562Z" fill="black"/>
+<path d="M17.4375 110H292.562" stroke-width="1.19199" stroke="#CCD3E4"/>
+<path d="M17.4375 146.667H292.562Z" fill="black"/>
+<path d="M17.4375 146.667H292.562" stroke-width="1.19199" stroke="#CCD3E4"/>
+<path d="M17.4375 183.333H292.562Z" fill="black"/>
+<path d="M17.4375 183.333H292.562" stroke-width="1.19199" stroke="#CCD3E4"/>
+<path d="M17.4375 183.333C48.4375 183.333 56.1875 51.3333 96.875 41.0667C137.562 30.8 150.156 154 198.594 121.733C247.031 89.4667 261.562 114.4 292.562 99.7333" stroke-width="3.57596" stroke="#3975D5"/>
+<path d="M17.4375 187.733C48.4375 187.733 62.9688 102.667 96.875 90.9333C130.781 79.2 150.156 180.4 198.594 154C247.031 127.6 261.562 139.333 292.562 145.2" stroke-width="3.57596" stroke="#E46B55"/>
+<path d="M17.4375 190.667C48.4375 190.667 67.8125 134.933 106.562 124.667C145.312 114.4 174.375 187.733 222.812 170.133C271.25 152.533 271.25 165.733 292.562 161.333" stroke-width="3.57596" stroke="#8C64C9"/>
+</g>
+<defs>
+<clipPath id="clip0_1_136">
+<rect width="310" height="220" fill="white"/>
+</clipPath>
+</defs>
+</svg>
