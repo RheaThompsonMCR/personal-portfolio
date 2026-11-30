@@ -13,3 +13,6 @@ Import this repository into Vercel with framework preset Other, no build command
 
 ## Design notes
 The desktop Figma introduction and Projects wording are used at all viewport sizes. The mobile-only Publications section is retained across sizes as a separate section so the navigation works. The six original Figma SVG exports are retained unmodified. Buttons display CV details until a real CV is supplied. Case studies are draft high-level summaries for review, not published research.
+
+## Phase 2
+Dedicated pages: about.html, experience.html, portfolio.html, publications.html, contact.html. Each existing case study also has a stable named HTML page; legacy case-study.html?id=... links remain valid. Edit content.js for profile, skills, experience, case studies, projects, publications and contact information. New case studies can use case-study.html?id=ID without creating a new file, or copy a named HTML page and set its data-project attribute for a clean URL. Portfolio filters use the type property. Materials are arrays of {title,url}; only add approved public links. All case study text is a draft for review; illustrations remain illustrative. The existing Vercel project deploys main automatically.
